@@ -12,6 +12,10 @@
   <a href="https://github.com/yitiaoxianyu90/ZZZ-RobinTouch/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/yitiaoxianyu90/ZZZ-RobinTouch?style=flat&amp;color=976320"></a>
 </p>
 
+> [!WARNING]
+> ## 触发长动作，必须保持 U 面板开启！
+> 按 **U** 打开设置面板，**不要关闭**。只有面板开启时，才能触发**摸脸、惊讶和害羞 A–D**。
+
 在《绝区零》里摸摸知更鸟的头，看她偏头、闭眼，脸颊微微泛红。轻拉一侧脸颊再松手，她会抬起同侧的手揉揉脸。
 
 <p align="center">
@@ -39,7 +43,7 @@
 
 ## 互动一览
 
-> **摸脸、惊讶和害羞 A–D 都需要保持 U 面板开启**，街景和角色面板均可触发。关闭后仍可普通触摸和拖动，进行中的动作会正常收势。想找准确落点，按 **Shift + U** 查看彩色判定区域。
+街景和角色面板都能触发长动作，**请保持 U 面板开启**。关闭后仍可普通触摸和拖动，进行中的动作会正常收势。按 **Shift + U** 查看彩色判定区域。
 
 | 部位 | 手势 | 反馈 |
 | --- | --- | --- |

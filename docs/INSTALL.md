@@ -2,6 +2,10 @@
 
 [返回首页](../README.md) · [English](INSTALL.en.md)
 
+> [!WARNING]
+> ## 触发长动作，必须保持 U 面板开启！
+> 按 **U** 打开设置面板，**不要关闭**。只有面板开启时，才能触发**摸脸、惊讶和害羞 A–D**。
+
 ## 下载与安装
 
 1. 准备 Windows 版《绝区零》，在 [XXMI Launcher](https://github.com/SpectrumQT/XXMI-Launcher) 中配置好 ZZMI。安装包不含启动器。无需安装 Blender、Python、RabbitFX 或 RobinJointCapture。

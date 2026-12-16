@@ -12,6 +12,10 @@
   <a href="https://github.com/yitiaoxianyu90/ZZZ-RobinTouch/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/yitiaoxianyu90/ZZZ-RobinTouch?style=flat&amp;color=976320"></a>
 </p>
 
+> [!WARNING]
+> ## Keep the U panel open to trigger long animations
+> Press **U** to open settings and **leave the panel open** for cheek rubs, Surprise and Shy A–D. Closing it prevents new long animations from starting.
+
 Pet Robin in <em>Zenless Zone Zero</em> and she tilts her head, closes her eyes and blushes. Tug gently on either cheek and let go to see her rub that side of her face.
 
 <p align="center">
@@ -39,7 +43,7 @@ Pet Robin in <em>Zenless Zone Zero</em> and she tilts her head, closes her eyes 
 
 ## Interactions
 
-> **Keep settings open (U) for cheek rubs, Surprise and Shy A–D** in free roam or on the character screen. Closing settings lets active clips finish and keeps ordinary touch and drag controls available. Press **Shift + U** to highlight the interaction zones in color.
+**Keep the U panel open** in free roam or on the character screen. Closing it lets active animations finish and keeps ordinary touch and drag controls available. Press **Shift + U** to highlight interaction zones.
 
 | Target | Gesture | Response |
 | --- | --- | --- |

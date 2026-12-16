@@ -2,6 +2,10 @@
 
 [Back to overview](../README.en.md) · [简体中文](INSTALL.md)
 
+> [!WARNING]
+> ## Keep the U panel open to trigger long animations
+> Press **U** to open settings and **leave the panel open** for cheek rubs, Surprise and Shy A–D. Closing it prevents new long animations from starting.
+
 ## Download and install
 
 1. Set up ZZMI for the Windows version of Zenless Zone Zero in [XXMI Launcher](https://github.com/SpectrumQT/XXMI-Launcher). The launcher is separate. Blender, Python, RabbitFX and RobinJointCapture are optional and unnecessary for installation.
