@@ -1,0 +1,12 @@
+*.zip
+*.7z
+*.blend*
+*.buf
+*.dds
+*.ib
+*.log
+__pycache__/
+FrameAnalysis*/
+Mods/
+Thumbs.db
+.DS_Store
