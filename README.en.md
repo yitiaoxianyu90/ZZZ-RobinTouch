@@ -1,16 +1,34 @@
-# RobinTouch · Interactive Robin mod
+<h1 align="center">🕊️ RobinTouch · Interactive Robin Mod</h1>
 
-[简体中文](README.md) · **English**　|　[Installation and troubleshooting](docs/INSTALL.en.md)
+<p align="center">
+  <strong><a href="https://github.com/yitiaoxianyu90/ZZZ-RobinTouch/releases/download/v2026.12.17/RobinTouch-ZZMI-20261217.zip">📦 Download mod · 32.99 MiB</a></strong>　·　
+  <a href="docs/INSTALL.en.md">Installation &amp; troubleshooting</a>　·　
+  <a href="README.md">简体中文</a>
+</p>
 
-In free roam in *Zenless Zone Zero*, hold **Alt**, point at the top of Robin’s head, then hold **Y** and move the mouse. She tilts her head, closes her eyes and blushes. Press **U** and leave settings open. Drag either cheek and let go to see her rub that side of her face.
+<p align="center">
+  <a href="https://github.com/yitiaoxianyu90/ZZZ-RobinTouch/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/yitiaoxianyu90/ZZZ-RobinTouch?color=6457b8"></a>
+  <a href="https://github.com/yitiaoxianyu90/ZZZ-RobinTouch/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/yitiaoxianyu90/ZZZ-RobinTouch/total?color=327e92"></a>
+  <a href="https://github.com/yitiaoxianyu90/ZZZ-RobinTouch/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/yitiaoxianyu90/ZZZ-RobinTouch?style=flat&amp;color=976320"></a>
+</p>
 
-> **Windows · ZZMI**　Download `RobinTouch-ZZMI-20261217.zip` (32.99 MiB) from **Releases → Assets**. GitHub’s **Source code** archives and **Code → Download ZIP** contain documentation only.
+Pet Robin in <em>Zenless Zone Zero</em> and she tilts her head, closes her eyes and blushes. Tug gently on either cheek and let go to see her rub that side of her face.
+
+<p align="center">
+  <a href="docs/images/wink.png"><img src="docs/images/wink.png" width="37%" alt="Robin tilting her head and winking"></a>
+  <a href="docs/images/blush.png"><img src="docs/images/blush.png" width="30%" alt="Robin blushing with her hands behind her back"></a>
+  <a href="docs/images/hands.png"><img src="docs/images/hands.png" width="31%" alt="Robin holding both hands over her heart"></a>
+</p>
 
 ## Quick start
+
+**Windows · ZZMI**　Use the mod download above. GitHub’s Source code and Download ZIP archives contain only documentation and screenshots.
 
 1. Enable ZZMI for Zenless Zone Zero in [XXMI Launcher](https://github.com/SpectrumQT/XXMI-Launcher).
 2. Extract all seven folders side by side into the ZZMI `Mods` directory. Move any previous installation outside that directory first.
 3. Start the game through XXMI and select Robin. If already running through ZZMI, press **F10** to reload. Press **U** to open the settings panel.
+
+## Controls
 
 | Action | Controls |
 | --- | --- |
@@ -20,6 +38,8 @@ In free roam in *Zenless Zone Zero*, hold **Alt**, point at the top of Robin’s
 | Reload and reset settings | F10 |
 
 ## Interactions
+
+> **Keep settings open (U) for cheek rubs, Surprise and Shy A–D** in free roam or on the character screen. Closing settings lets active clips finish and keeps ordinary touch and drag controls available. Press **Shift + U** to highlight the interaction zones in color.
 
 | Target | Gesture | Response |
 | --- | --- | --- |
@@ -31,12 +51,12 @@ In free roam in *Zenless Zone Zero*, hold **Alt**, point at the top of Robin’s
 | Chest | Drag / tap | Shy B / C |
 | Abdomen | Brief tap | Shy D |
 
-**Keep settings open (U) for cheek rubs, Surprise and Shy A–D** in free roam or on the character screen. Closing settings lets active clips finish and keeps ordinary touch and drag controls available. Press **Shift + U** to highlight the interaction zones in color.
-
 ## Motion and physics
 
-Seven motion clips share a 196-node rig. The mod simulates 163 physics bones for hair, fabric and accessories. Clips suppress native breathing and retain native sway by default. The mod uses mod actions and interactions to drive the extra simulation. Choose **原生 + Mod** to include native motion as an input.
+Seven motion clips share a 196-node rig. The mod simulates 163 physics bones for hair, fabric and accessories. Clips suppress native breathing and retain native sway by default. By default, only RobinTouch animations and touch interactions drive the extra simulation. Choose **原生 + Mod** to include native motion as an input.
 
-When opening an issue, include your versions, scene and steps to reproduce. Hide your UID in screenshots.
+---
+
+When [reporting an issue](https://github.com/yitiaoxianyu90/ZZZ-RobinTouch/issues), include your versions, scene and steps to reproduce. Hide your UID in screenshots.
 
 This is an unofficial fan project, unaffiliated with the game’s developer or publisher. Characters and original game assets belong to their respective owners.
