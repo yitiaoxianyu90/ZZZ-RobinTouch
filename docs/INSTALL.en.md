@@ -51,7 +51,7 @@ Settings last until the next reload. **F10** restores the defaults.
 | Cheek rubs, Surprise or Shy fail | Open settings with U and leave them open. Closing settings prevents new clips from starting. |
 | Abdomen tap fails | In free roam, press Shift + U to find the cyan zone. Release Y within 0.35 seconds and move no more than 6 pixels. |
 | Missing parts or misaligned motion | Use all seven folders from one build. Check for duplicate versions or other mods replacing the same model. |
-| Problem persists | Open an issue with the game and ZZMI versions, archive name, scene and exact steps. Hide your UID in screenshots. |
+| Problem persists | Continue troubleshooting on your own or ask an AI assistant for help. Include the game and ZZMI versions, archive name, scene, steps you took and what went wrong. Hide your UID and personal information before sharing screenshots. |
 
 ## Update or uninstall
 

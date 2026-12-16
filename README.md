@@ -57,6 +57,6 @@
 
 ---
 
-遇到问题，请在 [Issues](https://github.com/yitiaoxianyu90/ZZZ-RobinTouch/issues) 中附上触发步骤、游戏场景和版本，截图前请遮住 UID。
+遇到问题时，请参考[安装与排错指南](docs/INSTALL.md)自行排查，也可以向 AI 询问。分享截图前请遮住 UID 和个人信息。
 
 这是非官方玩家项目，与游戏开发商及发行商无隶属关系。角色和原始游戏素材归各自权利人所有。

@@ -57,6 +57,6 @@ Seven motion clips share a 196-node rig. The mod simulates 163 physics bones for
 
 ---
 
-When [reporting an issue](https://github.com/yitiaoxianyu90/ZZZ-RobinTouch/issues), include your versions, scene and steps to reproduce. Hide your UID in screenshots.
+If you run into a problem, use the [troubleshooting guide](docs/INSTALL.en.md) to work through it yourself or ask an AI assistant for help. Hide your UID and personal information before sharing screenshots.
 
 This is an unofficial fan project, unaffiliated with the game’s developer or publisher. Characters and original game assets belong to their respective owners.
